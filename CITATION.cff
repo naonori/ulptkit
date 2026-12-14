@@ -1,0 +1,39 @@
+cff-version: 1.2.0
+title: "ulptkit: fast one-loop power spectrum multipoles in Unified Lagrangian Perturbation Theory"
+message: >-
+  If you use this software, please cite the paper that describes the method and this
+  implementation (preferred-citation below) together with the software itself.
+type: software
+authors:
+  - family-names: Sugiyama
+    given-names: Naonori
+repository-code: "https://github.com/naonori/ulptkit"
+url: "https://github.com/naonori/ulptkit"
+abstract: >-
+  A dependency-minimal Python implementation of one-loop power spectrum calculations in
+  Unified Lagrangian Perturbation Theory. It computes real-space, redshift-space auto and
+  same-tracer real-redshift cross multipoles for matter and for biased tracers, together
+  with the one-loop standard perturbation theory that the model reduces to. The linear
+  power spectrum and the growth rate are inputs; the package carries no cosmology of its
+  own and needs only NumPy and SciPy.
+keywords:
+  - cosmology
+  - large-scale structure
+  - perturbation theory
+  - power spectrum
+  - redshift-space distortions
+  - baryon acoustic oscillations
+license: MIT
+version: 2.0.0
+date-released: 2026-12-15
+preferred-citation:
+  type: generic
+  authors:
+    - family-names: Sugiyama
+      given-names: Naonori
+  title: "ulptkit: Fast One-Loop Redshift-Space Galaxy Power-Spectrum Multipoles in Unified Lagrangian Perturbation Theory"
+  year: 2026
+  publisher:
+    name: Zenodo
+  doi: 10.5281/zenodo.25199750
+  url: "https://doi.org/10.5281/zenodo.25199750"
