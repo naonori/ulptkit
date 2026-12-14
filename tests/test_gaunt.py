@@ -46,7 +46,10 @@ def test_assoc_legendre_matches_scipy():
             w, c = assoc_legendre(l, m)
             poly = sum(float(ci) * mu ** i for i, ci in enumerate(c))
             mine = (1.0 - mu ** 2) ** (w / 2.0) * poly
-            assert np.max(np.abs(mine - lpmv(m, l, mu))) < 1e-12
+            ref = lpmv(m, l, mu)
+            # P_l^m reaches a few hundred at l = 8, so the bound is relative to its size:
+            # an absolute 1e-12 is below the rounding error of the reference there.
+            assert np.max(np.abs(mine - ref)) < 1e-12 * max(1.0, np.max(np.abs(ref)))
 
 
 def test_legendre_projection_reconstructs():
